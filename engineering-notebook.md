@@ -135,3 +135,10 @@ Reflection: I learnt how to convert the mm to cm and so I could turn this to the
 ---------
 
 ## Day 4
+
+- Date: 11/30/26
+
+My goal for today was to fix any of our existing bots problems so we can race normally and one of our biggest problems was our tire that wouldn't work.
+
+I worked on fixing the tire by disassembling a portion of our bot to fix the issue which I later discovered was through unconnection
+
