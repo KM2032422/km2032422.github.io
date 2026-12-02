@@ -4,7 +4,7 @@
 
 Project 1: [VEX VR](vex-vr.md): This project is all about my different assignments/projects on Vex VR
 
-Project 2:
+Project 2: [Robo Rally](Robo-Rally.md)
 
 ## CP science Projects
 
