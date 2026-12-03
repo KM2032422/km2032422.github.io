@@ -3,4 +3,161 @@
 This is our Robo Rally reflection process of our 2 month long process to build our bot, learn equations, code, all to get to the end to race our bot for our final project.
 
 ## Part 1
-### The build process
+### The build process:
+
+"What was the goal of Robo Rally?": Our teams goal for robo rally was to have the best bot we could make while keeping it above average in some areas, we did want to prioritize speed and drift, sort of like a Tokyo drift car where we could both drive and turn at the same time saving so much time. 
+
+Our robot's design had 2 Omni tires and 2 track tires in the back. The Omni tires were used to drift and the track tires would sort of drag itself so the bot would move forward, only the 2 front Omni tires have motors connected to them. We could've gone full Omni tires but the biggest problem with that was it was fully relying on drift which wasn't our full plan to start with. 
+
+We didn't have much code involved with this project but it could potentially be useful when looking for turn velocity so we could turn even faster but then it would just spiral out of control. 
+
+Our biggest design change was going from your normal vex robot to a kinda lean and wide robot which would align with my Tokyo drift car idea. We could've kept the normal vex robot but despite it working fine I wanted to experiment a little to see how it would work and since it did well we just kept it.
+
+There were multiple problems with our bot, but our most notable was one of our tires just never working, I had to fix that and found out it was because something wasn't screwed in but when it did work it worked well, this process did take half a class though.
+
+Our first test was just driving it on solid ground and to my surprise it actually drifted if you drive it In a certain way where you drive forward and quickly turn and once you turn you repeat to fully drift which was my plan to do the race course.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+ ## Part 2
+
+ ### What did I and my team learn: 
+
+ My biggest throwback that I've learned after all this is how much steps are actually necessary to finish this. First was actually building our robot which wasn't too bad since it wasn't hard to follow along, then midway I learned the most about valuables through a vex project which helped me understand that you can code something by telling it more specific actions to do rather then repeating drive forward or turn right/left. Then we had to make a scale model to see how it would fit with an actual sized course and here I learned how to convert mm to cm and it overall helped a bit. But I did have to understand friction a bit to understand how to get that Tokyo drift bot.
+
+Like I said, through multiple smaller vex projects from before and especially are most recent, I learned how to 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
