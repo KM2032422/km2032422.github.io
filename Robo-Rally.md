@@ -37,11 +37,35 @@ The main thing I learned from this project that I couldn't do before properly wa
 ### Race Day:
 
 
+Results work in progress
 
 
 
+-----------------------------------------------------------------------------------------------------------------------------------------------
 
+## Part 4
 
+### What would I improve
+
+The top 3 changes I wish I could make are making our bot more light, making our bot drift more smoothly, and probably making it faster. Our bot was good and the drift plan did require a little timing which stalled our a bot a bit, hence why we needed smoother drifting and faster bot which is already 2 of our criteria to have a better bot, but my last solution I wished I make was make it lighter so all 3 solutions coexist at the same time and since our race course was a 8 sort of it would have blasted the competition. 
+
+But if I had to pick 1 change it would be the lighter bot which could've solved every other problem at the same time and gets the most value but it is what it is and now I learned something from it. 
+
+If we tested this potential bot it would probably do well in the curves in the 8 but as soon as it goes through a straightaway it might struggle to catch up, I think it's almost impossible to make it fast while drifting with the vex parts at least, theirs not really enough power or resources to support it.
+
+I really wished I made my time more worth it, most of our project was getting the accurate scale and trying to update the bot in like a week to it's full potential was out of reach, but now I know to manage time more effectively and know what should get the most time and effort put into.
+
+To be honest there was not much bots to take inspiration from since most were the same but one was a little wide and long which seems bad but it sort of looked like it could cut a bot off mid turn making even our own idea pointless but it's an idea worth looking at.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+## Part 5 (Finale)
+
+### My contribution
+
+This portion was my contribution during the project:
+
+My role was the scale modeler as most my time was put into
 
 
 
