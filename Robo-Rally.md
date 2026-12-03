@@ -24,8 +24,17 @@ Our first test was just driving it on solid ground and to my surprise it actuall
 
  My biggest throwback that I've learned after all this is how much steps are actually necessary to finish this. First was actually building our robot which wasn't too bad since it wasn't hard to follow along, then midway I learned the most about valuables through a vex project which helped me understand that you can code something by telling it more specific actions to do rather then repeating drive forward or turn right/left. Then we had to make a scale model to see how it would fit with an actual sized course and here I learned how to convert mm to cm and it overall helped a bit. But I did have to understand friction a bit to understand how to get that Tokyo drift bot.
 
-Like I said, through multiple smaller vex projects from before and especially are most recent, I learned how to 
+Like I said, through multiple smaller vex projects from before and especially are most recent, I learned how variables really work. Variables are what explains a code to do something very specific, without it you would have to make custom codes and make a very long code that can be a frustration to make or rebuild, but variables shorten that code to be more hyper specific. I utilized the variables in our Robo Rally by sort making an head non code idea to make the drift bot make something similar to variables by adding factors like drift and the model scale. 
 
+What I learned personally from trouble shooting is not to feel tired even after multiple attempts. The thing with troubleshooting is it's gonna take awhile or short depending on your problem, like I said earlier, finding the problem with the tire is I had to fully disassemble the front just for us to see 1 metal rod wasn't fully connected, it sucks but we can learn to be determined with it and find the root of the problem and solve it. 
+
+The main thing I learned from this project that I couldn't do before properly was scaling accurate models. Before Robo Rally I wasn't fully aware of how to actually scale but lucky me, a decent portion of our work was making an accurate scale model. It takes multiple factors to make an accurate scale like scaling something up or down to be accurate to what a real life scale would be. It did surprise me learning that it takes more than trying to guess what it could be but equations like scaling mm by 10 to get cm. 
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+## Part 3
+
+### Race Day:
 
 
 
