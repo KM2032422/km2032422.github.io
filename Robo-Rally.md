@@ -65,7 +65,11 @@ To be honest there was not much bots to take inspiration from since most were th
 
 This portion was my contribution during the project:
 
-My role was the scale modeler as most my time was put into
+My role was the scale modeler as most of my time was put into that and most of my effort was for our scale which is what my team struggled the most in. My team made decisions, one of my teammates build most of the bot's features, another would fix our issues after we finished, and I would do our scaling and work sheets. The system did work out in the end because we were able to get everything done at the end but it did leave us with little time to actually make the bot idea I had. 
+
+Our biggest setback that wasn't related to the bot was the scaling process. That took forever to get done because we would get our equations wrong sometimes and get some things right and we would have to restart our equations and remake our model. After my team finished the bot they did help me finish the scale and we just had to fix the tire problem then we finished. And one of our teammates noticed the problem with the wheel which we were able to fix.
+
+ As a teammate I wished I helped better with my own time management since the scale took a lot of my time since I didn't fully get it and I had to constantly remake the equations to get the right cm to accurately scale. Otherwise I did feel like I learned a lot from this project.
 
 
 
