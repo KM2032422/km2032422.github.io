@@ -37,7 +37,7 @@ The main thing I learned from this project that I couldn't do before properly wa
 ### Race Day:
 
 
-Results work in progress
+
 
 
 
