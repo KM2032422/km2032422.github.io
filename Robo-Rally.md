@@ -36,9 +36,9 @@ The main thing I learned from this project that I couldn't do before properly wa
 
 ### Race Day:
 
+Our time was 25 seconds and my plan for the drift car somewhat worked since we could technically drift but it required whoever was driving to stop and turn fast and drive again which might have wasted time a bit. What I noticed from other bots is they focused more on blocking bots off by using deeper turns and from what I saw it worked. 
 
-
-
+I noticed the other teams bots are usually normal but the drivers can have a different playstyle to win like some would cut off others, drive fast, drift like ours, or all of above but since we stuck to an area and stuck with it we probably did decent there.
 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------
